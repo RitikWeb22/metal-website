@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+@theme {
+  --font-cursive: "Edu NSW ACT Cursive", cursive;
+  --font-roboto: "Roboto", sans-serif;
+}
+a.active {
+  color: oklch(82.8% 0.189 84.429);
+}
+a.not-active {
+  color: gray;
+}
